@@ -19,7 +19,7 @@ runs:
     # Exchanges the GitHub OIDC token for pub.dev's PUB_TOKEN (needs id-token: write on the job);
     # without it `flutter pub publish` falls back to an interactive login.
     - name: Configure pub.dev OIDC authentication
-      uses: dart-lang/setup-dart@6afc89df92d6eb3834022f73cd65adc8cdfcb92d
+      uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b
       with:
         sdk: 3.13.7
     - name: Set up Flutter package
